@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Daniel Santos</h1>
 <h3 align="center">A passionate frontend developer from Brazil</h3>
 
-
-- 🔭 I’m currently working on **Open-Social**
-
 - 🌱 I’m currently learning **C, JS, HTML, CSS**
 
 - 📫 How to reach me **danielsantosme8@gmail.com**
